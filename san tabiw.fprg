@@ -4,9 +4,9 @@
         <attribute name="name" value="san tabiw"/>
         <attribute name="authors" value="8Taq"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-18 03:36:33 "/>
+        <attribute name="saved" value="2026-12-20 11:20:03 "/>
         <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTY7IjAzOjEyOjAzICI7MjMxNA=="/>
-        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMTg7IjAzOjM2OjMzICI7MjsyNDM0"/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMjA7IjExOjIwOjAzICI7MzsyNDE3"/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
@@ -16,7 +16,7 @@
             <assign variable="urunis" expression="1"/>
             <output expression="&quot;sandi tap (1-100)&quot;" newline="True"/>
             <input variable="san"/>
-            <while expression="san != jasirinSan">
+            <while expression="san != jasirinSan and urunis &lt; 7">
                 <assign variable="urunis" expression="urunis + 1"/>
                 <if expression="jasirinSan &gt; san">
                     <then>
@@ -30,7 +30,14 @@
                 <input variable="san"/>
                 <output expression="&quot;urunis:&quot; &amp; urunis" newline="True"/>
             </while>
-            <output expression="&quot;taptin malades endi atindi ayt&quot;" newline="True"/>
+            <if expression="san == jasirinSan">
+                <then>
+                    <output expression="&quot;siz &quot; &amp; urunis &amp; &quot; taptiniz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;utildin duris san: &quot; &amp; jasirinSan" newline="True"/>
+                </else>
+            </if>
         </body>
     </function>
 </flowgorithm>
